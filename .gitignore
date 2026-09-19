@@ -1,1 +1,28 @@
+# Sensitive Firebase Credentials
 serviceAccountKey.json
+*.json.key
+
+# Python Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# VSCode / IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Local Calibration and Dataset Captures
+calibration_data.json
+known_faces/
+scratch/
+
+# OS generated files
+.DS_Store
+Thumbs.db
